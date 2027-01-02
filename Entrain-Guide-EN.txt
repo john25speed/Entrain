@@ -1,0 +1,33 @@
+﻿Entrain Monitor 2.0.1 • Windows 10/11 x64 • Beta
+
+If your controller already works, leave it paired. Press Home and check the charts. Close the Windows Add a device dialog before searching in Entrain. For the first test, keep only one controller on.
+
+LANGUAGE
+Auto • Windows follows the Windows display language at startup. Russian Windows uses Russian. All other languages use English. Click Auto • EN, Auto • RU, EN or RU at the top of the window, or right-click the tray icon and choose Language / Язык. Select English, Русский or Auto • Windows. The app remembers your choice in your Windows profile. Setup has its own language selector. New log entries use the selected language. Existing entries stay unchanged.
+For Russian instructions, open Entrain-Guide.txt.
+
+FIND THE BUTTONS
+Hold the controller with the sticks facing up and the USB-C port pointing away from you.
+1. Look at the four face buttons on the right. Use the leftmost of those four, closest to the center of the controller. It is Y on our Entrain and X on an Xbox layout. Do not use the D-pad on the left.
+2. On the top edge, find the small SYNC button to the left of the USB-C port. Home is a separate button.
+Open guide-en.png for the Entrain layout or xbox-en.png for the Xbox layout. In the app, click How to connect and use Labels to switch the diagram. This does not remap any buttons.
+
+FIRST CONNECTION
+1. Turn on Bluetooth in Windows. If your controller is already connected over Bluetooth as an Xbox controller, skip to step 4.
+2. Turn the controller off. Hold the left face button (Y or X). Keep holding it while pressing SYNC for about two seconds. Release both when the light flashes rapidly.
+3. If the light does not flash rapidly, check the battery and the instructions for your controller revision. If Windows detects Gamepad or Pro Controller, turn the controller off and try again. Some manuals specify SYNC + X. Check the physical layout on your unit.
+4. Click Find Xbox. Check the name and address of your Xbox Wireless Controller before confirming. If unsure, click No and turn off other controllers. Confirm any Windows pairing prompt only for your own controller. If the search times out, repeat steps 2 and 4.
+5. Press both triggers and move both sticks. The test requires 35 seconds of continuous monitoring, a single XInput slot and active Bluetooth and HID for the selected controller. A green tray icon indicates XInput activity. Check the test result in the main window.
+6. Next time, briefly press Home. Try turning the controller off and on and repeating the test. To switch devices, right-click the tray icon and choose Select another Xbox.
+
+IF YOUR CONTROLLER DISCONNECTS
+• Click Repair and follow the prompts. Entrain checks the saved device and requests HID activation when needed. HID is the input service. XInput is the input interface used by games.
+• If prompted to pair again, first make the light flash rapidly. Check the last digits of the device address. Removing the saved pairing requires separate confirmation. If the new pairing fails, enter pairing mode again and click Repair.
+• Code 87 means Windows rejected a parameter in the HID request. Code 258 means the operation timed out. If the error returns, open Log. Save your work before restarting Windows. After restarting, press Home. If Windows has forgotten the pairing, repeat the connection steps.
+• If Bluetooth is unavailable, open Bluetooth settings from the tray menu. If drops happen only on this computer, check for adapter driver updates from its manufacturer. You can test XInput separately with a USB data cable. Unplug the cable for a wireless test.
+• To compare behavior, toggle Background HID recovery in the tray menu. Entrain cannot wake a powered-off controller. It does not reboot Windows, reset the Bluetooth adapter or remove unrelated Bluetooth devices.
+
+FEEDBACK
+https://github.com/john25speed/Entrain/issues
+Include your Windows version, Bluetooth adapter, left face button label, LED pattern, error code and what happens after pressing Home. Omit Bluetooth addresses, computer names and personal information.
+The local log is at %LOCALAPPDATA%\EntrainMonitor\events-v2.txt. You can delete it after exiting the app.

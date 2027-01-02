@@ -7,6 +7,7 @@ def between(a,b):
 mock=r"""
 using System;
 using System.Runtime.InteropServices;
+class Lang { public static string T(string ru,string en){return en;} }
 class Test {
  struct Device{public int Size,Connected,Authenticated;public string Name; public ulong Address;}
  struct Search{public int Size,Auth,Connected,Saved,Unknown,Scan,Duration;}

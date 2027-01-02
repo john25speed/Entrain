@@ -11,3 +11,7 @@ start "" /wait build\Entrain.exe --guide guide.png
 if errorlevel 1 exit /b 1
 start "" /wait build\Entrain.exe --xbox xbox.png
 if errorlevel 1 exit /b 1
+for %%i in (guide xbox preview) do (
+  start "" /wait build\Entrain.exe --render en %%i-en.png
+  if errorlevel 1 exit /b 1
+)
